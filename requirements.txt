@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+supabase
+langchain-community
+langchain-huggingface
+langchain-ollama
+langchain-experimental
+sentence-transformers
+python-dotenv
+requests
+httpx
+pydantic
+pypdf
